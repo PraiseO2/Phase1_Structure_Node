@@ -1,0 +1,17 @@
+# Environment — NEVER commit this
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+bot.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

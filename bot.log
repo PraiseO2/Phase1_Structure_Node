@@ -1,0 +1,1443 @@
+[2026-04-11T18:39:54.917Z] [INFO ] Wallet: 5d8tyP6a5o6joeznBuDL9NSrGKH61e2Lw19W3Jz1haTi
+[2026-04-11T18:39:56.828Z] [INFO ] Balance: 0.3798 SOL
+
+[2026-04-11T18:39:56.838Z] [INFO ] 🎯 Raydium AMM v4 sniper active...
+[2026-04-11T18:39:56.865Z] [INFO ] 🎯 Pump.fun sniper active...
+[2026-04-11T18:39:56.867Z] [INFO ] 📊 Position monitor active (every 5s)...
+[2026-04-11T18:39:56.868Z] [INFO ] 🤖 Bot is live. Ctrl+C to stop.
+
+[2026-04-11T18:39:59.581Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:39:59.583Z] [INFO ]    Token:     4ytpZgVoNB66bFs6NRCUaAVsLdtYk2fHq4U92Jnjpump
+[2026-04-11T18:39:59.584Z] [INFO ]    Liquidity: 1034.87 SOL
+[2026-04-11T18:39:59.588Z] [INFO ]    TX:        https://solscan.io/tx/5AiJURNeSuyMvTBPKDTBpsGqPVDzpVdxaMMzDfHVBuV91tb1u5cZauCAj9gxiLizxxbMt77eC64KexJTiCr83wyb
+[2026-04-11T18:40:00.534Z] [WARN ]    ⛔ Pool not found for 4ytpZgVo...
+[2026-04-11T18:40:00.659Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:00.660Z] [INFO ]    Token:     DXBYAw9aQheMdujaLZYnVSpKSK4n8jMS7HfLbiv5RWnS
+[2026-04-11T18:40:00.667Z] [INFO ]    Liquidity: 155.25 SOL
+[2026-04-11T18:40:00.674Z] [INFO ]    TX:        https://solscan.io/tx/61ZzTFSQ2j9heEqd6qrsrybazAubexskvKxopcb3xYk2Pm6tiKR6G1kCh2jqCM6Bbe9KUsavmzGDX4WRsNuxDNcJ
+[2026-04-11T18:40:00.700Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:00.705Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:00.956Z] [INFO ]    Pool: GVmfWskwEi5AvyULvhLgDmo1mVqrdNAk2qFMfzyTafNo
+[2026-04-11T18:40:00.958Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:00.961Z] [TRADE] BUY DXBYAw9a... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:01.195Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:01.198Z] [INFO ]    Token:     8zMZUQyJDoryx8GHMD25d7JSqg8mGEK2GiPhSFBopump
+[2026-04-11T18:40:01.205Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T18:40:01.205Z] [INFO ]    TX:        https://solscan.io/tx/2X66SfJUAAdWBiQczQUjZHFgafhBuDd1P4aXSS68TThgstbak54W1WiTSyQtsA1NTG2WvjEFGanE3hj6fdXY7X1r
+[2026-04-11T18:40:01.205Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T18:40:01.555Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:01.555Z] [INFO ]    Token:     8VNz5ty1uXLWfBsFqtN4tNiLkg1gijC4Jj1D6Z4BpCnx
+[2026-04-11T18:40:01.556Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T18:40:01.556Z] [INFO ]    TX:        https://solscan.io/tx/zx2kyFMUqHWjUikt8JxvaCWENcU6GgtfCatUag1dKi1C9knQ3PzuupyyjnwND15r3fkBRxXNM6TMDK3GLbScnUL
+[2026-04-11T18:40:01.556Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T18:40:01.571Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:01.571Z] [INFO ]    Token:     7ZcQM4RZ1RsyhJCGLDauMDzX85FLGNTNAAbAkDtGVsHF
+[2026-04-11T18:40:01.572Z] [INFO ]    Liquidity: 551.10 SOL
+[2026-04-11T18:40:01.572Z] [INFO ]    TX:        https://solscan.io/tx/4CjLk3jSD7FgRTrDzbcNwaUrLFxJNKmHAmPko9vtBGKNH3R6g7AdNWbKr5Y1iwnex67hvZBn9pZk4eZTc9QE35o9
+[2026-04-11T18:40:01.586Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:01.593Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:01.593Z] [INFO ]    Token:     AxWXdrBAvWqafT98hS9WPbPpuXsVJHwEZjuqNW9xpump
+[2026-04-11T18:40:01.593Z] [INFO ]    Liquidity: 145.20 SOL
+[2026-04-11T18:40:01.593Z] [INFO ]    TX:        https://solscan.io/tx/43WxyLpu1y6eCVEq2gL4uEqZiA7NRdQf17qkdrJBaKWPJFpqjwpceaNNi2CJETQVYh8gVKiUuYjZULQMAS1X3Fmi
+[2026-04-11T18:40:01.620Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T18:40:01.621Z] [INFO ]    Token: 3YMgRfVpumChx8yqcrGxqG9fhurakpFDamYdjVp9pump
+[2026-04-11T18:40:01.621Z] [INFO ]    TX:    https://solscan.io/tx/3AAE6mYm6qzWHmJ2GDCJ83cVaFNMaWvAHKxAdaXQtiv9a4Zrys8jL5rhxDENkrWYy7ARk76wYDLsQUkjnpMr1fT3
+[2026-04-11T18:40:01.621Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:01.621Z] [TRADE] BUY 3YMgRfVp... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:01.637Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:01.637Z] [INFO ]    Token:     4wFKC2A5NPU2aSgZhoEm5cFwEja5PnNrpfa1EZuxpump
+[2026-04-11T18:40:01.637Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T18:40:01.638Z] [INFO ]    TX:        https://solscan.io/tx/4oThmVEBG7w3DrRQyArPEsM67VNihc6bGsUcQUEAYcAJZMny8SqQZc2JmhHyL3ZX2mKd7Fy2hKbxLHyL1iiYYNeG
+[2026-04-11T18:40:01.638Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T18:40:01.660Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:01.660Z] [INFO ]    Token:     94vr3oJHfgXAR1CVk3mgMVPfr6Mm5xDxGur6ijZ8pump
+[2026-04-11T18:40:01.661Z] [INFO ]    Liquidity: 4413.60 SOL
+[2026-04-11T18:40:01.661Z] [INFO ]    TX:        https://solscan.io/tx/5QA2AagwaaQoL5qFJ5PT9YYYFWJ8QvdGiEGKZW8srDzpVPX4YQUDB5pt6YbQ8yJGpa2e7wb8t7puZbVg9GZbTuyV
+[2026-04-11T18:40:01.910Z] [INFO ]    Pool: FxQMbbbkwWuu1xVYpG3jDZBdsTVVQ1gNo531FcqWNWqA
+[2026-04-11T18:40:01.911Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:01.912Z] [TRADE] BUY 7ZcQM4RZ... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:02.334Z] [INFO ]    Pool: Edz6vXkgRVxPmd7dG1XEBQyWsqqk89n1rSLtL8gugp6N
+[2026-04-11T18:40:02.334Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:02.334Z] [TRADE] BUY AxWXdrBA... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:02.382Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:02.382Z] [INFO ]    Token:     JJ4QpqUYzs9LUPrF6uJKQbkA4ofSnvkwQ3RBcVLFSjd
+[2026-04-11T18:40:02.383Z] [INFO ]    Liquidity: 0.07 SOL
+[2026-04-11T18:40:02.383Z] [INFO ]    TX:        https://solscan.io/tx/4DNcCD1bR8xBNucRLvdH5Q9s6mYRPLv81pRNFMSZoaU9LrtrSaT2ZXLr1VVESoHRXVVHtvmzqQzEvhw1CYsc4kyX
+[2026-04-11T18:40:02.383Z] [INFO ]    ⛔ Skipped: 0.07 SOL < min 5 SOL
+[2026-04-11T18:40:02.565Z] [WARN ]    ⛔ Pool not found for 94vr3oJH...
+[2026-04-11T18:40:03.277Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:03.278Z] [INFO ]    Token:     5CkqmRJ5UbKeSd38YsdwwCPXj1BvjgBpDTPio4KeBM2r
+[2026-04-11T18:40:03.278Z] [INFO ]    Liquidity: 908.63 SOL
+[2026-04-11T18:40:03.278Z] [INFO ]    TX:        https://solscan.io/tx/5Y2tkmLfda27bypETFrd2i5M8wi8Tb7Sw7n97oFDdqgGpGPgrnn3KSfCzHrCQqbe8JJBPCL5SAoQMnH1ELXJCqj2
+[2026-04-11T18:40:03.476Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T18:40:03.564Z] [INFO ]    Pool: 81R2yxEHNzH45kH4uBToHyyg3Vc4SUxAG3hRU4HXobha
+[2026-04-11T18:40:03.564Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:03.564Z] [TRADE] BUY 5CkqmRJ5... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:03.603Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:03.604Z] [INFO ]    Token:     CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH
+[2026-04-11T18:40:03.606Z] [INFO ]    Liquidity: 1284.54 SOL
+[2026-04-11T18:40:03.606Z] [INFO ]    TX:        https://solscan.io/tx/3Rsm2mp9A4vZvc5GEcJ7tnbU595z7StLjo4E5Mw85bQzbG8j2YFotyxGThsVoFfBprJNiLnkqjDvxvRKPKWJnNwZ
+[2026-04-11T18:40:03.843Z] [TRADE] BUY OK DXBYAw9a... | https://solscan.io/tx/5Y3hc6QiSTsfGewkKo48BvD3wS3picJVonChPwVrZXwK3yMJ7S9JzyPkANzERvGiyQPsixPsaxg4sAcCGdKyXLLX
+[2026-04-11T18:40:04.065Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:04.066Z] [INFO ]    Token:     ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY
+[2026-04-11T18:40:04.066Z] [INFO ]    Liquidity: 15256.62 SOL
+[2026-04-11T18:40:04.067Z] [INFO ]    TX:        https://solscan.io/tx/45KdBShJbzatqUTPUU4a6iebnCpdKGtaVwzgZvdqm5spvcHwDVGQSeqA4eZhrVsjVdjad7Qxtoyo98AT3UZ3yXdA
+[2026-04-11T18:40:04.208Z] [WARN ]    ⛔ Pool not found for CASHx9KJ...
+[2026-04-11T18:40:04.756Z] [INFO ]    Pool: 22WrmyTj8x2TRVQen3fxxi2r4Rn6JDHWoMTpsSmn8RUd
+[2026-04-11T18:40:04.757Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:04.757Z] [TRADE] BUY ED5nyyWE... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:04.990Z] [TRADE] BUY 3YMgRfVp... | 0.01 SOL | attempt 2
+[2026-04-11T18:40:05.459Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:05.459Z] [INFO ]    Token:     BCkhhzgKc8FafHktvz7TPEVe2XEWEk6wLP5neS8epump
+[2026-04-11T18:40:05.460Z] [INFO ]    Liquidity: 17.35 SOL
+[2026-04-11T18:40:05.461Z] [INFO ]    TX:        https://solscan.io/tx/4hrNSzEdzsMvSxsB31xGpDJQ5EkxQuW1T7VcPjpEZR8Dv3WDXubuwdG9syovWc47pjL8XehDJVCbwUcj5zZbiH5R
+[2026-04-11T18:40:05.763Z] [TRADE] BUY OK 7ZcQM4RZ... | https://solscan.io/tx/3SbkqwxscGdcvVwVx2kQvRTSv13TmhUv1qK9VRG1Joxqd53gNhRypVy33EWTbnW9hKxrh4oTusncowqo6ex2BioN
+[2026-04-11T18:40:06.200Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:06.201Z] [INFO ]    Token:     mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So
+[2026-04-11T18:40:06.204Z] [INFO ]    Liquidity: 8508.51 SOL
+[2026-04-11T18:40:06.205Z] [INFO ]    TX:        https://solscan.io/tx/3bMufcM3cgHpwKngmL89zrCKTAb79XMaa9mzwAdeFvbScc26Zbk7rjrT9R7oowkCJEZstGcAr6fEHg8xUHhVwyoF
+[2026-04-11T18:40:06.217Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:06.505Z] [WARN ]    ⛔ Pool not found for BCkhhzgK...
+[2026-04-11T18:40:06.540Z] [INFO ]    Pool: ZfvDXXUhZDzDVsapffUyXHj9ByCoPjP4thL6YXcZ9ix
+[2026-04-11T18:40:06.541Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:06.542Z] [TRADE] BUY mSoLzYCx... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:06.865Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:06.865Z] [INFO ]    Token:     6SkNuuZUcV42GbWUg9UisQWkKB4QxsY4cofURdMQpump
+[2026-04-11T18:40:06.866Z] [INFO ]    Liquidity: 16.83 SOL
+[2026-04-11T18:40:06.866Z] [INFO ]    TX:        https://solscan.io/tx/2yL29EHbqtLsTNTdux8hJUfK2wc9zKFh994PXYPzPt5x2S981pQjVzZ6Bem7CFAm8s6nKRGNbC9QYFeSW1MVjDJt
+[2026-04-11T18:40:07.856Z] [WARN ]    ⛔ Pool not found for 6SkNuuZU...
+[2026-04-11T18:40:08.977Z] [TRADE] BUY OK AxWXdrBA... | https://solscan.io/tx/2GXJZWakcxsxzaL7gLL2uGL8DFkmab81oFqk9E9dd4Lh61pDpGEfNebAGnHyuXb9FrTzevgo8SWhXm9sFiSiTsxF
+[2026-04-11T18:40:09.380Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:09.381Z] [INFO ]    Token:     8Wqbst4qAN2FqBCCh5gdXq2WJ7vTNWEY4oNLrpUg7Tya
+[2026-04-11T18:40:09.382Z] [INFO ]    Liquidity: 2.31 SOL
+[2026-04-11T18:40:09.382Z] [INFO ]    TX:        https://solscan.io/tx/5N4PwJYLnoWtcfWTKVUszKWQKYWDHjuG3u9ZYiDAkDo2nfM59mm5UL92gEMyiA2uQBBamcmh4C2ef8Eg1b6ysrvn
+[2026-04-11T18:40:09.383Z] [INFO ]    ⛔ Skipped: 2.31 SOL < min 5 SOL
+[2026-04-11T18:40:10.419Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:10.419Z] [INFO ]    Token:     PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF
+[2026-04-11T18:40:10.419Z] [INFO ]    Liquidity: 659.79 SOL
+[2026-04-11T18:40:10.420Z] [INFO ]    TX:        https://solscan.io/tx/4qXfEMJd1XBTdhUrMXqcsUDjjfRUCHKcPEGpqMz8BBPzP4Zgk1eNLo1quNpg9xmB7zLuTjnD3jLyHyTbiJ75e5TG
+[2026-04-11T18:40:10.423Z] [INFO ]    📊 Position opened | tokens received: 13194322806
+[2026-04-11T18:40:11.307Z] [WARN ]    ⛔ Pool not found for PreweJYE...
+[2026-04-11T18:40:11.766Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:11.767Z] [INFO ]    Token:     4Cz14NTPU1FoqznD8hC5v2zywDtgvpJT8zv92JwGpump
+[2026-04-11T18:40:11.768Z] [INFO ]    Liquidity: 16.64 SOL
+[2026-04-11T18:40:11.777Z] [INFO ]    TX:        https://solscan.io/tx/5CvdxYrry8t1zMg9VdzVqfhz6xbVY2f8JqCqsVfAuCY3jNygCoXvAA79tkFJ8GLc1U5ih96hANY51uEGHYHn3Dit
+[2026-04-11T18:40:12.856Z] [WARN ]    ⛔ Pool not found for 4Cz14NTP...
+[2026-04-11T18:40:12.920Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:12.921Z] [INFO ]    Token:     HQ8vcMykfcUSzbWA3xQqHTXurk8PoGdWgqarbrtMiAHQ
+[2026-04-11T18:40:12.921Z] [INFO ]    Liquidity: 78.58 SOL
+[2026-04-11T18:40:12.921Z] [INFO ]    TX:        https://solscan.io/tx/YxKNZYatiKmWnSkqaXJYfKp8bdQYZbTP7raLq8TWMUcHGNsz9boSLKQYdQ3nmhcZ2sxMDVb1bCB7D9ejG8V9hwD
+[2026-04-11T18:40:13.163Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:13.238Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:13.239Z] [INFO ]    Token:     6C7BivG4osXk1xgbFJZz5k3fkTFpHyMVB7VZM6WvUDnk
+[2026-04-11T18:40:13.240Z] [INFO ]    Liquidity: 0.01 SOL
+[2026-04-11T18:40:13.241Z] [INFO ]    TX:        https://solscan.io/tx/5vBze7ivZuk1ZQCnnU3fKn7pbBA5LvLzva7mocspfPMaEpLHG34Q5JCdPj9kgTKobkqzZXhLoCRaYx4HcfvzdYiP
+[2026-04-11T18:40:13.241Z] [INFO ]    ⛔ Skipped: 0.01 SOL < min 5 SOL
+[2026-04-11T18:40:13.261Z] [INFO ]    Pool: EZSgb4MQ136oVXq9QNVfptuK7XMdSgmWTbmb6F8cjfQ9
+[2026-04-11T18:40:13.261Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:13.262Z] [TRADE] BUY HQ8vcMyk... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:13.268Z] [INFO ]    📊 Position opened | tokens received: 0
+[2026-04-11T18:40:13.339Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:14.074Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:14.075Z] [INFO ]    Token:     91Jd53Y79z29jg3KYX5de868dUyXkBqo2wQivjcepump
+[2026-04-11T18:40:14.076Z] [INFO ]    Liquidity: 18.79 SOL
+[2026-04-11T18:40:14.077Z] [INFO ]    TX:        https://solscan.io/tx/2z6Zebd63Tuf7Ug9xuYzGekh1gory4cCxTkDCcSzo2P9eWWY9wAFxjrHVdVPD4CjPtt3tE9xFwQUzL42iuyGJAH8
+[2026-04-11T18:40:14.146Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:14.147Z] [INFO ]    Token:     A1G51NzGhVXtR9yG4VxX4KVEEKyQEDZfntRuBSCRpump
+[2026-04-11T18:40:14.148Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T18:40:14.149Z] [INFO ]    TX:        https://solscan.io/tx/3dyJg7Wj3ZtZZNsjbH8hHykkVYxqTuJMX7QxCJekjqNPhhkEDaQTdbbTRudVUavyARtJKP6yZEbBgZD5rJYxHMEu
+[2026-04-11T18:40:14.149Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T18:40:14.212Z] [WARN ] Buy attempt 1 failed: failed to get info about account 22WrmyTj8x2TRVQen3fxxi2r4Rn6JDHWoMTpsSmn8RUd: Error: 429 Too Many Requests: {"jsonrpc": — retrying in 1500ms
+[2026-04-11T18:40:14.608Z] [WARN ] Buy attempt 2 failed: failed to get recent blockhash: Error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate li — retrying in 3000ms
+[2026-04-11T18:40:14.747Z] [INFO ]    Pool: CL6hsXSjh8a84SqpECAK816roXRem8uXFRUPCeV1vep1
+[2026-04-11T18:40:14.748Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:14.749Z] [TRADE] BUY 91Jd53Y7... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:14.868Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:14.871Z] [INFO ]    Token:     Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB
+[2026-04-11T18:40:14.871Z] [INFO ]    Liquidity: 3946.26 SOL
+[2026-04-11T18:40:14.872Z] [INFO ]    TX:        https://solscan.io/tx/3ougpC1CB5YvtEusL4tBaBzQNzw2WakNPYGJxA1RS6PkaKpCECmTvUSAzAk3Br628yN3tWVL9GrRtVxXCUqNGcP
+[2026-04-11T18:40:15.267Z] [ERROR] Pump.fun sniper error: fetch failed
+[2026-04-11T18:40:15.296Z] [INFO ]    Pool: CSQ8vrQGFigHDgFJQPNBZRatmaEbFGWcddo3D7KwtRE
+[2026-04-11T18:40:15.296Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:15.297Z] [TRADE] BUY Es9vMFrz... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:15.343Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T18:40:15.584Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:15.585Z] [INFO ]    Token:     JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN
+[2026-04-11T18:40:15.590Z] [INFO ]    Liquidity: 37.53 SOL
+[2026-04-11T18:40:15.591Z] [INFO ]    TX:        https://solscan.io/tx/5XU8szzy7XsgDAqtcTn7Px27irzucicdrxwEWNVuBVxUX7azRB1cUQVWEKz44XErkFHHywqjoRTiXDXdPsRjp8W3
+[2026-04-11T18:40:15.713Z] [TRADE] BUY ED5nyyWE... | 0.01 SOL | attempt 2
+[2026-04-11T18:40:15.893Z] [INFO ]    Pool: 4Ys7ErCsxVDfKYMfHVhBHmdv6A24AKy6sYD5ep9gXvoh
+[2026-04-11T18:40:15.893Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T18:40:15.894Z] [TRADE] BUY JUPyiwrY... | 0.01 SOL | attempt 1
+[2026-04-11T18:40:16.045Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T18:40:16.082Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T18:40:16.460Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T18:40:16.461Z] [INFO ]    Token:     74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump
+[2026-04-11T18:40:16.461Z] [INFO ]    Liquidity: 3.08 SOL
+[2026-04-11T18:40:16.462Z] [INFO ]    TX:        https://solscan.io/tx/4TCfBGjm6utgft4G2CzqnqqNuDCCuupvb2acSvfjFUSt2rMRoV7fYqt8iWcXUPKnUiTHiD7QHFqFXiPBvuYjNoDF
+[2026-04-11T18:40:16.463Z] [INFO ]    ⛔ Skipped: 3.08 SOL < min 5 SOL
+[2026-04-11T18:40:16.485Z] [INFO ]    📊 Position opened | tokens received: 339945310
+[2026-04-11T18:40:16.776Z] [INFO ] 🛑 Bot stopped.
+[2026-04-11T19:49:21.679Z] [INFO ] Wallet: 5d8tyP6a5o6joeznBuDL9NSrGKH61e2Lw19W3Jz1haTi
+[2026-04-11T19:49:22.757Z] [INFO ] Balance: 0.3436 SOL
+
+[2026-04-11T19:49:22.760Z] [INFO ] 🎯 Raydium AMM v4 sniper active...
+[2026-04-11T19:49:22.769Z] [INFO ] 🎯 Pump.fun sniper active...
+[2026-04-11T19:49:22.770Z] [INFO ] 📊 Position monitor active (every 5s)...
+[2026-04-11T19:49:22.771Z] [INFO ] 🤖 Bot is live. Ctrl+C to stop.
+
+[2026-04-11T19:49:25.368Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:25.368Z] [INFO ]    Token:     5CkqmRJ5UbKeSd38YsdwwCPXj1BvjgBpDTPio4KeBM2r
+[2026-04-11T19:49:25.369Z] [INFO ]    Liquidity: 905.68 SOL
+[2026-04-11T19:49:25.369Z] [INFO ]    TX:        https://solscan.io/tx/667ahYht3ck2iNJiwY13pxCURgV7kC4Ru5CwbrS7ATgsnHdk4sMoAXcGBt5b2TDJehz5UhuqU4MKyVNriBAwovsM
+[2026-04-11T19:49:25.630Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:25.633Z] [ERROR] Pump.fun sniper error: fetch failed
+[2026-04-11T19:49:25.722Z] [INFO ]    Pool: 81R2yxEHNzH45kH4uBToHyyg3Vc4SUxAG3hRU4HXobha
+[2026-04-11T19:49:25.723Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:25.725Z] [TRADE] BUY 5CkqmRJ5... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:26.317Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:26.986Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:26.986Z] [INFO ]    Token:     NNUh1LCb6LiocPr62tYrztYMVFg1dczXnXESqbkpump
+[2026-04-11T19:49:26.986Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:49:26.987Z] [INFO ]    TX:        https://solscan.io/tx/3g19qKH7CwNtTL1NdZp3FuuvNz6fvTD1C6c7gFzcU6hecvfZqi9ujsFKyERNcUadoA9QAAGUiMPyTkCDSR7NhkKX
+[2026-04-11T19:49:26.987Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:49:27.704Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:27.705Z] [INFO ]    Token:     EWWDzCwq4UYW3ERTXbdgd6X6sdkKHFMJqRz1ZiFcpump
+[2026-04-11T19:49:27.705Z] [INFO ]    Liquidity: 25.74 SOL
+[2026-04-11T19:49:27.705Z] [INFO ]    TX:        https://solscan.io/tx/21U4i4y8e7mQGf2h5p8FJSUEdJ8PtciH7SxJdaKZxfk9qwtngoz4sykMYS8iPq3Z7xbBXuo7Wvmvi9aS5jppHghg
+[2026-04-11T19:49:27.880Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:27.880Z] [INFO ]    Token:     7ZcQM4RZ1RsyhJCGLDauMDzX85FLGNTNAAbAkDtGVsHF
+[2026-04-11T19:49:27.880Z] [INFO ]    Liquidity: 564.23 SOL
+[2026-04-11T19:49:27.880Z] [INFO ]    TX:        https://solscan.io/tx/iSCxJzCnWr2aL59Ao2DMQgdZa7HCsD49TJQSWVjmN6ycKMbceSzWK1e1YCFQKYgFfyAsyBAhiXwfLujSftUkzD8
+[2026-04-11T19:49:28.201Z] [INFO ]    Pool: FxQMbbbkwWuu1xVYpG3jDZBdsTVVQ1gNo531FcqWNWqA
+[2026-04-11T19:49:28.202Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:28.202Z] [TRADE] BUY 7ZcQM4RZ... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:28.310Z] [INFO ]    Pool: Am1SqWAHhaKWS4H9uwHweeYxCaECR5yDYZiX1jD9RVMP
+[2026-04-11T19:49:28.311Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:28.311Z] [TRADE] BUY EWWDzCwq... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:29.966Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:29.966Z] [INFO ]    Token:     GaMGdgK6MGya23QiNNR58rBRwdTr2preSjwQeCdqpump
+[2026-04-11T19:49:29.966Z] [INFO ]    Liquidity: 16.67 SOL
+[2026-04-11T19:49:29.966Z] [INFO ]    TX:        https://solscan.io/tx/5AjiejcdRw7WrykUsKyYCpAKc46ps6crr1aa5x9cRWaUcQZuCq5H5ssQuTqxZbtfZHPNGFDxWMG7hHTEPq7R4MVe
+[2026-04-11T19:49:30.580Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:30.580Z] [INFO ]    Token:     21AErpiB8uSb94oQKRcwuHqyHF93njAxBSbdUrpupump
+[2026-04-11T19:49:30.581Z] [INFO ]    Liquidity: 174.53 SOL
+[2026-04-11T19:49:30.582Z] [INFO ]    TX:        https://solscan.io/tx/2AmnpgVKCUybsQywBtqXAHsyr464V4DpGqhgbSAHSLCTKxb4FdgWKZyE93LbKQMLNtkSYog8VvzTMHsWvRAYTYGe
+[2026-04-11T19:49:31.143Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:31.143Z] [INFO ]    Token:     Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB
+[2026-04-11T19:49:31.144Z] [INFO ]    Liquidity: 15561.72 SOL
+[2026-04-11T19:49:31.144Z] [INFO ]    TX:        https://solscan.io/tx/465cQoFak15hkkzLQCwRZraSh48VBTFjUqqD7NsF2aWoLEXRbL9hK8Uu6AfAWErH992nVhad1r2BpbyrqyJjA3cn
+[2026-04-11T19:49:31.192Z] [INFO ]    Pool: 32vFAmd12dTHMwo9g5QuCE9sgvdv72yUfK9PMP2dtBj7
+[2026-04-11T19:49:31.192Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:31.193Z] [TRADE] BUY 21AErpiB... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:31.448Z] [INFO ]    Pool: CSQ8vrQGFigHDgFJQPNBZRatmaEbFGWcddo3D7KwtRE
+[2026-04-11T19:49:31.448Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:31.448Z] [TRADE] BUY Es9vMFrz... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:31.472Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:31.473Z] [INFO ]    Token:     8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS
+[2026-04-11T19:49:31.476Z] [INFO ]    Liquidity: 38.79 SOL
+[2026-04-11T19:49:31.477Z] [INFO ]    TX:        https://solscan.io/tx/59SFrbraF95hCsL4H7j9ueeAXUG3a7BabjhTQBs3oUexs62c58Ua7A1VoqwX1rkfGRBvPD96SFtu5rZ7G5XFU18K
+[2026-04-11T19:49:31.574Z] [INFO ]    Pool: DohUJhA7tnhvPRMcgLtJBWnwXAzhxnKF7k2VtfLCzoz3
+[2026-04-11T19:49:31.574Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:31.575Z] [TRADE] BUY GaMGdgK6... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:31.882Z] [TRADE] BUY OK 5CkqmRJ5... | https://solscan.io/tx/5H3wMTLqf7bTJhLBJ2H142tNxoaRm6KZFTrhRA1zBGvzJRJdvAmsbvocNYwfUrRN8tSwFk2DTYe7zEoq7tJH8AUn
+[2026-04-11T19:49:32.038Z] [INFO ]    Pool: Eb9qkfiSzKd185KdWLkZrMrejKEbA2ah2BK7spNmoPej
+[2026-04-11T19:49:32.038Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:32.039Z] [TRADE] BUY 8XtRWb4u... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:32.630Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:32.630Z] [INFO ]    Token:     6cvrZWgEUkr82yKAmxp5cQu7wgYYBPULf16EUBp4pump
+[2026-04-11T19:49:32.632Z] [INFO ]    Liquidity: 594.53 SOL
+[2026-04-11T19:49:32.633Z] [INFO ]    TX:        https://solscan.io/tx/5chWZAZPP5X8LuExjToxMpiYSb79wM6NRZmraHguMGfL6XoDF9k4KnZYqCVWfiCAQGabg8PdhDvu4wKwaqJA5Wf2
+[2026-04-11T19:49:32.837Z] [TRADE] BUY OK EWWDzCwq... | https://solscan.io/tx/ZsnMfh9ffeTXeDFNke9TS6BS7ZVkFBtNfF7HHrjhQXqN8KsfU7KchAShwYvu6eKkcSWQM6BqxztNZnE7FU5Erx9
+[2026-04-11T19:49:33.217Z] [INFO ]    Pool: 5agHe4Ubd4eo59FTXWmi7d8haFS3zPVn2hT8UtSt1r8G
+[2026-04-11T19:49:33.217Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:33.217Z] [TRADE] BUY 6cvrZWgE... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:33.764Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 1500ms
+[2026-04-11T19:49:34.571Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:34.572Z] [INFO ]    Token:     2tQoLPdMejXsVRNpb5p1WVbs5tnx1bTHzfsbqX3Dpump
+[2026-04-11T19:49:34.577Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:49:34.577Z] [INFO ]    TX:        https://solscan.io/tx/56zATuDYzGcTHcWb8Yrn8pTrxGxj1Q1AjEWQgttdtuLwgqH3L3PeiLHH2EqDfpnQMLW3W6yPdgcy2oYB5Jhi1QJU
+[2026-04-11T19:49:34.577Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:49:34.777Z] [ERROR] Pump.fun sniper error: fetch failed
+[2026-04-11T19:49:34.829Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:34.829Z] [INFO ]    Token:     eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump
+[2026-04-11T19:49:34.830Z] [INFO ]    Liquidity: 38.80 SOL
+[2026-04-11T19:49:34.830Z] [INFO ]    TX:        https://solscan.io/tx/DLZacaQsFE2oDoye5Wc2krSqYDLb3bWjNa8wfKMvR29juesKUbK9ftuhi5Ww6dsz4Mb9Um2Ni7uCeEKgwXdngLq
+[2026-04-11T19:49:34.846Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:34.928Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:34.928Z] [INFO ]    Token:     LKs585hmjprZnpovRRuSv2Z99HHQdDGp9nP86pdpump
+[2026-04-11T19:49:34.929Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:49:34.929Z] [INFO ]    TX:        https://solscan.io/tx/5xYto84u6YuCqtsF1bmDnEZZEDG7Kzd4ULYu9bHNag8E5a3nav4k15H2nbyvTZft9LDp4i7WeTJhK744SPiLPjkW
+[2026-04-11T19:49:34.929Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:49:35.134Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:35.266Z] [TRADE] BUY Es9vMFrz... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:35.289Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:35.443Z] [INFO ]    Pool: 9PqBsa9CjN3echVJfGQzSkC4X8SWa3wzyjP7oZrh4226
+[2026-04-11T19:49:35.443Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:35.444Z] [TRADE] BUY eL5fUxj2... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:36.429Z] [TRADE] BUY OK GaMGdgK6... | https://solscan.io/tx/4qH4dYeief6pPDQeKxQgJQGAdmkfkBwmPY6xNzByi1Pgg5xJ2n6WWE1Vp9G21kffJZBv1yPvb2yMkrwLk6hSKmju
+[2026-04-11T19:49:36.469Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:36.470Z] [INFO ]    Token:     EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm
+[2026-04-11T19:49:36.470Z] [INFO ]    Liquidity: 29347.04 SOL
+[2026-04-11T19:49:36.470Z] [INFO ]    TX:        https://solscan.io/tx/5K4S778nxDwt8EgS7Nkrybxxftm9n9d78ReCYZUrQyQMirdFiaGnteBae8UAcvKqz68ZqHPLs7kcZYt4vRSTcjqC
+[2026-04-11T19:49:36.600Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:36.748Z] [INFO ]    Pool: 6q1Yzpa95ojAwhuTqzBfpBKe7bZCNrLJpUoGKvBKypin
+[2026-04-11T19:49:36.749Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:36.749Z] [TRADE] BUY EKpQGSJt... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:37.520Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:37.521Z] [INFO ]    Token:     7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs
+[2026-04-11T19:49:37.521Z] [INFO ]    Liquidity: 4423.50 SOL
+[2026-04-11T19:49:37.521Z] [INFO ]    TX:        https://solscan.io/tx/4p2CtdcvK6rc3iv73VfxSXP7W5WUn5V77uPbUHKxNM52XiNA1dzuqGX1WYMnvCzQjseDHWcWfba3QLk9LjnJL2b9
+[2026-04-11T19:49:37.779Z] [INFO ]    Pool: 4yrHms7ekgTBgJg77zJ33TsWrraqHsCXDtuSZqUsuGHb
+[2026-04-11T19:49:37.779Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:37.779Z] [TRADE] BUY 7vfCXTUX... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:38.162Z] [TRADE] BUY OK 8XtRWb4u... | https://solscan.io/tx/rY6a7ULzpDwdkX5wthgG1dDvDnNiXtVfjZC6NeTvawsvvoEZfVKz2uM6cAEyzKoDdFxdveRqmbmPqfoN765MbWt
+[2026-04-11T19:49:38.505Z] [TRADE] BUY OK 21AErpiB... | https://solscan.io/tx/3Mr8Bh1Fgjo3phzMsrPGF3JWecfu7MdvucCk8vdYnHS92WPATAKtgDAc7UoSEViRoWE9R756jAVLNsNC8y5Pjf4C
+[2026-04-11T19:49:39.144Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:49:39.145Z] [INFO ]    Token: 4VJ1RccPxCuTyrYGhNXZVDF9WFqFnoYy2ubwkukGpump
+[2026-04-11T19:49:39.145Z] [INFO ]    TX:    https://solscan.io/tx/5KGuHPdKJFMvCP6E1ra9QoDCx9UB8nKcUPG9SuEZy5KwzMtXRAhy8SLecTfHaQqAHikG3op4VTw5diR3k9CAYjwN
+[2026-04-11T19:49:39.145Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:39.146Z] [TRADE] BUY 4VJ1RccP... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:40.140Z] [TRADE] BUY OK 6cvrZWgE... | https://solscan.io/tx/5wznQNU7m9YuxhPNhFuwFcyNN1DjRnDa5Ey85h5HwNVRFAXqLqscqK8abSx5zfYCfdzHm3P2xiLbMXYRtdTcXKq3
+[2026-04-11T19:49:40.375Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:49:40.376Z] [INFO ]    Token: 7RWANASXzXJLyvJwiqYkkjqcHpuiXHtiqP4iq7supump
+[2026-04-11T19:49:40.377Z] [INFO ]    TX:    https://solscan.io/tx/2EEv8zKJHdijPX4jdUj7g7yjdkHcbffENuWsbcHN8UnGbNsdPjDbeo2Qwquf1wFArGkiGhKBKgYUmESNLJ3CUMUr
+[2026-04-11T19:49:40.379Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:40.380Z] [TRADE] BUY 7RWANASX... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:40.541Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:49:40.659Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:40.659Z] [INFO ]    Token:     9WJDMBDJ5B8juecvQ98aNvopei9CgLRBUSAsGWi9moon
+[2026-04-11T19:49:40.659Z] [INFO ]    Liquidity: 166.89 SOL
+[2026-04-11T19:49:40.659Z] [INFO ]    TX:        https://solscan.io/tx/5acMKk9MP5K2GbiEaJuwdhw2sXLxCRZGjr1kzK4NQxw1UV6taauCwTNmtkAgmGe4eWnxdweKACZGADp7m6QFUCkE
+[2026-04-11T19:49:40.779Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:40.860Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:40.961Z] [INFO ]    Pool: 8PAbgbfF29uzkjbkvfqZYJZcUtjShQWo8u3ACiXnFUC
+[2026-04-11T19:49:40.961Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:40.962Z] [TRADE] BUY 9WJDMBDJ... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:41.202Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:49:41.203Z] [INFO ]    Token: 2MYA9ma5fx6bqScZojh5RCzvPTyDTFNzhCsi4LDUpump
+[2026-04-11T19:49:41.203Z] [INFO ]    TX:    https://solscan.io/tx/3PcQKBBZi6bpc3Kj6uum4dgH2v3swXDJUABQecMJnTgFfVYXgwKqwh2un4VjM7venYRqx2ryvXTXgnJPE4VULhXq
+[2026-04-11T19:49:41.204Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:41.204Z] [TRADE] BUY 2MYA9ma5... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:41.379Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:41.380Z] [INFO ]    Token:     9mKmj7HAydbVGEZyrY5LD6NhUJb17k3iXp3BmqTQRjVt
+[2026-04-11T19:49:41.380Z] [INFO ]    Liquidity: 16.85 SOL
+[2026-04-11T19:49:41.380Z] [INFO ]    TX:        https://solscan.io/tx/XMcQ2ZWkoartdPbZYg4GCUWKhcgds9uaxXvrb3CF1qQzzCdCFPJkW4Q34z4e7Ff4TXwuMX7geVb9DfDuaebWw2j
+[2026-04-11T19:49:42.087Z] [INFO ]    📊 Position opened | tokens received: 124249235
+[2026-04-11T19:49:42.115Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:42.115Z] [INFO ]    Token:     DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+[2026-04-11T19:49:42.115Z] [INFO ]    Liquidity: 1518.33 SOL
+[2026-04-11T19:49:42.115Z] [INFO ]    TX:        https://solscan.io/tx/5415epfzRL2mDdZzcDzSPWDfCU1eRtMuDoLFXY4yuUiFHNo9cEvX9HWSxT1K3meePM5XLkZUGzvGYNpkhW2f5Huf
+[2026-04-11T19:49:42.419Z] [INFO ]    Pool: 93RwQjMHUcqPNadje7tqkfK4BejDxcCYnABQkENytQFj
+[2026-04-11T19:49:42.420Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:42.420Z] [TRADE] BUY 9mKmj7HA... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:42.712Z] [INFO ]    📊 Position opened | tokens received: 0
+[2026-04-11T19:49:43.648Z] [INFO ]    Pool: Dwq4PxyBQ8dHPmP5u5H7bHsjHp46StGtkSy2gEVedDm
+[2026-04-11T19:49:43.648Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:43.648Z] [TRADE] BUY DezXAZ8z... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:44.256Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 3000ms
+[2026-04-11T19:49:44.711Z] [INFO ]    📊 Position opened | tokens received: 603003461
+[2026-04-11T19:49:44.753Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:49:44.853Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:49:44.854Z] [INFO ]    Token: F1i5xrF9bqrWVEhdLwMwztN8csxebd8oGEKPmfKKpump
+[2026-04-11T19:49:44.854Z] [INFO ]    TX:    https://solscan.io/tx/QF3RoZMBgQU7YssmfrFh9fuTKPGPsFJfsdcw6gWnAPt2qsRfBYv4XawQBhXofbtPhpoVNp9X3bKCqry399bowhG
+[2026-04-11T19:49:44.855Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:44.856Z] [TRADE] BUY F1i5xrF9... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:46.839Z] [TRADE] BUY OK 7vfCXTUX... | https://solscan.io/tx/qFPVyNxu42yvFega8BJVoh35vytk4YtEKgrLYRoCLwzSXNiXNeUUhmhT124tzJxuMqQzt9EqGEZVmeEnBMcADQ6
+[2026-04-11T19:49:47.257Z] [TRADE] BUY Es9vMFrz... | 0.01 SOL | attempt 3
+[2026-04-11T19:49:47.444Z] [ERROR] Raydium sniper error: fetch failed
+[2026-04-11T19:49:47.821Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:49:48.501Z] [INFO ]    📊 Position opened | tokens received: 3721380191
+[2026-04-11T19:49:49.322Z] [TRADE] BUY 2MYA9ma5... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:50.624Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:49:50.701Z] [WARN ] Buy attempt 1 failed: failed to get recent blockhash: Error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate li — retrying in 1500ms
+[2026-04-11T19:49:51.205Z] [WARN ] Buy attempt 1 failed: failed to get info about account 4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:49:51.257Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:49:52.014Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:49:52.125Z] [TRADE] BUY 7RWANASX... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:52.202Z] [TRADE] BUY 7ZcQM4RZ... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:52.661Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 361769 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20198 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 357245 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:49:52.661Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 361769 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20198 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 357245 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:49:52.705Z] [TRADE] BUY 4VJ1RccP... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:52.758Z] [TRADE] BUY F1i5xrF9... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:52.988Z] [ERROR] Pump.fun sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:49:53.385Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:49:53.385Z] [INFO ]    Token: ASrE5mKdKoqX2AzhnmcS6uv6VCDQ3D3oApnYJAKwpump
+[2026-04-11T19:49:53.386Z] [INFO ]    TX:    https://solscan.io/tx/65ZrGZzCT1mFWiyMigxekaePVpitPfBhPibsjaHutwmqNQSVNHnqGb4bQramik71EVHb3zz7SaT7nwaUy9LLwMHK
+[2026-04-11T19:49:53.387Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:53.388Z] [TRADE] BUY ASrE5mKd... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:53.837Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:49:53.964Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:53.964Z] [INFO ]    Token:     3qq54YqAKG3TcrwNHXFSpMCWoL8gmMuPceJ4FG9npump
+[2026-04-11T19:49:53.965Z] [INFO ]    Liquidity: 15.51 SOL
+[2026-04-11T19:49:53.965Z] [INFO ]    TX:        https://solscan.io/tx/52pbSqBc8rgBwJW2BQqpVbNm4pjh6DyLFmu6o8aj3ryQ34Bdtxc8tCRtJyxri8hpuwJoMSYb951qYdfmiZD6kNcT
+[2026-04-11T19:49:54.391Z] [INFO ]    📊 Position opened | tokens received: 0
+[2026-04-11T19:49:54.516Z] [INFO ]    Pool: 8ZeYHZg4iKWyrCdpyNgLKZuEkDC6AkQNT4q8q3zNFX4n
+[2026-04-11T19:49:54.517Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:54.517Z] [TRADE] BUY 3qq54YqA... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:54.734Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 1500ms
+[2026-04-11T19:49:55.100Z] [TRADE] BUY 2MYA9ma5... | 0.01 SOL | attempt 3
+[2026-04-11T19:49:55.473Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:49:55.951Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 1500ms
+[2026-04-11T19:49:56.017Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 1500ms
+[2026-04-11T19:49:56.235Z] [TRADE] BUY DezXAZ8z... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:56.254Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:49:56.838Z] [TRADE] BUY 7RWANASX... | 0.01 SOL | attempt 3
+[2026-04-11T19:49:57.033Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:57.033Z] [INFO ]    Token:     CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH
+[2026-04-11T19:49:57.033Z] [INFO ]    Liquidity: 25003.40 SOL
+[2026-04-11T19:49:57.034Z] [INFO ]    TX:        https://solscan.io/tx/5pH3W52CZ94yGi8zyLofZygV2yM82bRR4KVUQZWk9Q8EWKrGfbLqeYPBD3vWQ3WPsdDWj1hQQavXQR3mduNhTxf2
+[2026-04-11T19:49:57.153Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:49:57.154Z] [INFO ]    Token: H3zv6xrQzrmLMfje4adPhN3q955v65YRp6SU1yKqpump
+[2026-04-11T19:49:57.154Z] [INFO ]    TX:    https://solscan.io/tx/eikgwg8BtfZkvzSGidDkvtBRjhdvMVPk2BTq8VZ6U5V1Ft1e4o3S77SFnvSceLKLiWMBMsRUPPcYTFW3fx7XF5z
+[2026-04-11T19:49:57.155Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:49:57.155Z] [TRADE] BUY H3zv6xrQ... | 0.01 SOL | attempt 1
+[2026-04-11T19:49:57.181Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:49:57.461Z] [TRADE] BUY eL5fUxj2... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:57.517Z] [TRADE] BUY 9WJDMBDJ... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:58.474Z] [TRADE] BUY F1i5xrF9... | 0.01 SOL | attempt 3
+[2026-04-11T19:49:58.614Z] [INFO ]    📊 Position opened | tokens received: 36971
+[2026-04-11T19:49:58.684Z] [TRADE] BUY ASrE5mKd... | 0.01 SOL | attempt 2
+[2026-04-11T19:49:59.024Z] [WARN ]    ⛔ Pool not found for CASHx9KJ...
+[2026-04-11T19:49:59.179Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:49:59.179Z] [INFO ]    Token:     6vVfbQVRSXcfyQamPqCzcqmA86vCzb2d7B7gmDDqpump
+[2026-04-11T19:49:59.180Z] [INFO ]    Liquidity: 474.90 SOL
+[2026-04-11T19:49:59.180Z] [INFO ]    TX:        https://solscan.io/tx/5CCqiCbofS3VrcpYsnx1L1rwGUqRaLgWRoQHMbsYmBqZMEfQEzPLxWWrDzqhowr6uu5dnn2eH4vQtNRGyJNB7vam
+[2026-04-11T19:49:59.253Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 1500ms
+[2026-04-11T19:49:59.355Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 194386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 6198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:49:59.355Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 194386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 6198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:00.056Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 189886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 10698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:00.058Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 189886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 10698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:00.125Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:00.127Z] [INFO ]    Token:     EgURibe1qtrcbKuzJeqBDYHqmEDCN9VMJeL7E3uHpump
+[2026-04-11T19:50:00.129Z] [INFO ]    Liquidity: 133.69 SOL
+[2026-04-11T19:50:00.129Z] [INFO ]    TX:        https://solscan.io/tx/26Y4oCqNgoKtibuN3UsivzLaSBUNMHedf1wzqthbgScXSbB9wfEQd5mRmNZEWek4h5N9ZGNozqRwFjcaevSeE7sj
+[2026-04-11T19:50:00.573Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:00.578Z] [INFO ]    Token:     63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9
+[2026-04-11T19:50:00.580Z] [INFO ]    Liquidity: 7431.66 SOL
+[2026-04-11T19:50:00.581Z] [INFO ]    TX:        https://solscan.io/tx/3VdvkZZyGTWT2zmQ4xhHnN3ECGkXcyhEd6Gh5VdmefMUstpY8eWXRbgJgGZbTn1n1wxErrTA4PopprCxHvv6D1Zu
+[2026-04-11T19:50:00.753Z] [TRADE] BUY EKpQGSJt... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:00.776Z] [INFO ]    Pool: 9gJtVVWdCbW4zHX7NxcGCt62Ff7CbNFvceTVSbkTtayb
+[2026-04-11T19:50:00.777Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:00.778Z] [TRADE] BUY 6vVfbQVR... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:00.794Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:50:00.919Z] [INFO ]    Pool: 5QBX5gmFmgEKhQoiPoBDnPjpy4WWV66GZkizLoTS6gjK
+[2026-04-11T19:50:00.920Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:00.920Z] [TRADE] BUY EgURibe1... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:01.034Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:01.036Z] [INFO ]    Token:     Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump
+[2026-04-11T19:50:01.036Z] [INFO ]    Liquidity: 26622.43 SOL
+[2026-04-11T19:50:01.038Z] [INFO ]    TX:        https://solscan.io/tx/2PEi7NVPhkD9RGL36uyqpe8xi5AC6FMV5SCtaQYgXUuYkxrXky1VvpuFgsrhdF2k1NG85NjemP5zuhiaPSkZEfGc
+[2026-04-11T19:50:01.211Z] [INFO ]    Pool: 4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar
+[2026-04-11T19:50:01.212Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:01.214Z] [TRADE] BUY 63LfDmNb... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:01.479Z] [INFO ]    📊 Position opened | tokens received: 591840168340
+[2026-04-11T19:50:01.624Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:01.631Z] [INFO ]    Token:     2YRWcDvMGAzoBNqyEYeseBQqMy3p9AUYyaYGag2Epump
+[2026-04-11T19:50:01.631Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:50:01.632Z] [INFO ]    TX:        https://solscan.io/tx/2VPyE3G9QrtTcerAixSAyEW51GCfquTugTurhmendL57i2MvbyECMGixsBrecHBbn63UKzfsoRvaPnHMmCQeZWRN
+[2026-04-11T19:50:01.632Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:50:01.651Z] [INFO ]    Pool: 7yqchGBXWazJaxPj8H37Dq6cuwHK64pb7JmbQWVb4DDH
+[2026-04-11T19:50:01.652Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:01.652Z] [TRADE] BUY Dfh5DzRg... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:02.358Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:02.639Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:02.640Z] [INFO ]    Token:     JJ4QpqUYzs9LUPrF6uJKQbkA4ofSnvkwQ3RBcVLFSjd
+[2026-04-11T19:50:02.640Z] [INFO ]    Liquidity: 0.02 SOL
+[2026-04-11T19:50:02.640Z] [INFO ]    TX:        https://solscan.io/tx/4gDNt9iYx8fZy66QaoZy749Ji7c9sGTFnG75jXaczvYVB74Th6WsppoapWizJLhHaiyHTjGGjLrdFQNv8epNmSYu
+[2026-04-11T19:50:02.640Z] [INFO ]    ⛔ Skipped: 0.02 SOL < min 5 SOL
+[2026-04-11T19:50:02.835Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 3000ms
+[2026-04-11T19:50:02.967Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:02.967Z] [INFO ]    Token: 4Cii7Ycu6VtYE5CHKsejAHHvrqewjECPXgedsgKnpump
+[2026-04-11T19:50:02.968Z] [INFO ]    TX:    https://solscan.io/tx/3UGMUbRxjybTf3r9zxjUqeBqzwBztbD6Q3kb4raMQJyKS2RigUb2C3fG6L7a3Yy9bzmm7Tyhd18uF2kRNPGmPbWU
+[2026-04-11T19:50:02.968Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:02.969Z] [TRADE] BUY 4Cii7Ycu... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:03.172Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:03.174Z] [INFO ]    Token: DJmqPTJgSUqpUsdXoeuVyajN7KwvdjmoCkoX2Movpump
+[2026-04-11T19:50:03.175Z] [INFO ]    TX:    https://solscan.io/tx/FhjuJ9Mx2ZnWUryhN22MSmYaqL8B8Dd3QaFFoPjnaNs5pFXSpfhjDghdjCc9q6gxEBtpjAgM1dXGo7qB6PtfkuK
+[2026-04-11T19:50:03.185Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:03.186Z] [TRADE] BUY DJmqPTJg... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:03.445Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:03.447Z] [INFO ]    Token:     J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr
+[2026-04-11T19:50:03.447Z] [INFO ]    Liquidity: 38.91 SOL
+[2026-04-11T19:50:03.448Z] [INFO ]    TX:        https://solscan.io/tx/3e2Ew9SkjhWgpai1wgBqDmXABfDH7hJ1aHTv2kvnvfLo3487CbU9TF5RPNxkm4FWCiHDX1XsgJP5RXKPUN4YqMvf
+[2026-04-11T19:50:03.781Z] [INFO ]    Pool: 9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR
+[2026-04-11T19:50:03.782Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:03.783Z] [TRADE] BUY J3NKxxXZ... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:03.931Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:03.994Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:03.995Z] [INFO ]    Token:     BJvb2NzHwTbTK64qvarRutp48qicwEWUCHmnpidJYBMb
+[2026-04-11T19:50:03.997Z] [INFO ]    Liquidity: 17.91 SOL
+[2026-04-11T19:50:03.998Z] [INFO ]    TX:        https://solscan.io/tx/3aNTxFjTLzTRCJuuLxvmpVnLvT85vowoybuNuyJupWovgYenoZ9jJx392GnoMKBgGTXEGMrt5bL1q7dmv6GDG4Qm
+[2026-04-11T19:50:04.417Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:04.418Z] [INFO ]    Token:     USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB
+[2026-04-11T19:50:04.418Z] [INFO ]    Liquidity: 0.41 SOL
+[2026-04-11T19:50:04.418Z] [INFO ]    TX:        https://solscan.io/tx/awXRecwKky3yf6mGDMDAMNamuR2bv1zHr83LhXJc89FuA8gHZrV4TiNRcvfisUjGSxKk2Sb2LZNKw6vQSmeGKof
+[2026-04-11T19:50:04.419Z] [INFO ]    ⛔ Skipped: 0.41 SOL < min 5 SOL
+[2026-04-11T19:50:04.522Z] [INFO ]    Pool: FtWZ81FXwL5x6zmnovCdRbW1ryRE4rPFmjpkQ7sKkkJG
+[2026-04-11T19:50:04.522Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:04.523Z] [TRADE] BUY BJvb2NzH... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:05.360Z] [TRADE] BUY ASrE5mKd... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:05.837Z] [TRADE] BUY DezXAZ8z... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:06.980Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:06.983Z] [INFO ]    Token: 74MK6Lg85ViRDaGUnwYCLRDLHhhiCz7S2MKWW92ypump
+[2026-04-11T19:50:06.984Z] [INFO ]    TX:    https://solscan.io/tx/2a5PDYd8o1wP2YxpybyVwrEAZGbbHFBdmRa2mPDcgC133UdNhtdZC2VuTua2BeY2CRL5VyAK9FRJ476pG9DQa1sb
+[2026-04-11T19:50:06.984Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:06.985Z] [TRADE] BUY 74MK6Lg8... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:07.198Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:07.199Z] [INFO ]    Token:     8qGUScMx6yuDYTH7CP9RVGAxbibzinrLuY85BmbWpump
+[2026-04-11T19:50:07.199Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:50:07.200Z] [INFO ]    TX:        https://solscan.io/tx/314Y4SFfrPRH1455z4ihBqznrHypUm8yvKHpAkvQz7uvjuV4ihKUdsncN3y9Fn741BVBXcuHiNcSPEcWeNRvy6C8
+[2026-04-11T19:50:07.200Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:50:07.310Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:07.925Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:07.926Z] [INFO ]    Token:     HS4RawQsNwiu9pEeW4YV9mZU3Sf2LbWB6sDfwEYj3CgY
+[2026-04-11T19:50:07.927Z] [INFO ]    Liquidity: 5.36 SOL
+[2026-04-11T19:50:07.928Z] [INFO ]    TX:        https://solscan.io/tx/2daiuCYgtv5ioLFchx6DGLYgaX8rrwj4L8pspjBywsY85A3prwsYHpMVmgmskNa3Nc3ZSQzgRxchZEMn9FaMyaQ7
+[2026-04-11T19:50:07.990Z] [WARN ] Buy attempt 2 failed: failed to get info about account 9PqBsa9CjN3echVJfGQzSkC4X8SWa3wzyjP7oZrh4226: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:08.008Z] [WARN ] Buy attempt 2 failed: failed to get info about account 8PAbgbfF29uzkjbkvfqZYJZcUtjShQWo8u3ACiXnFUC: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:08.217Z] [INFO ]    Pool: Gs8DN2PKEMW5vYiVWfZVj6ga45ceZxaeJjemaWpFsugt
+[2026-04-11T19:50:08.218Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:08.220Z] [TRADE] BUY HS4RawQs... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:08.618Z] [ERROR] Buy failed after 3 attempts: failed to get recent blockhash: TypeError: fetch failed
+[2026-04-11T19:50:08.619Z] [ERROR]    ❌ Buy failed: failed to get recent blockhash: TypeError: fetch failed
+[2026-04-11T19:50:08.812Z] [TRADE] BUY DJmqPTJg... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:08.950Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:09.809Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:10.440Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:10.446Z] [INFO ]    Token:     A9cnysJe8gBdSn8gotgZkwEDn1FXDvo85rBKqwGPpump
+[2026-04-11T19:50:10.447Z] [INFO ]    Liquidity: 90.51 SOL
+[2026-04-11T19:50:10.448Z] [INFO ]    TX:        https://solscan.io/tx/4iFeoq9gWNe1q8YMMEzpULud89T1MPuMqTthq4gxWyC5u5QVFYJ52yZKvTgUK3bymxdCmZkVMrWyu2hnTYv8FoA3
+[2026-04-11T19:50:10.452Z] [TRADE] BUY 4Cii7Ycu... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:10.956Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:10.992Z] [TRADE] BUY eL5fUxj2... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:11.011Z] [TRADE] BUY 9WJDMBDJ... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:11.073Z] [WARN ] Buy attempt 1 failed: failed to get recent blockhash: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:11.271Z] [INFO ]    Pool: CPfzfvhbSHkeYy4bAwSkwqCDdEvoyDM2bXtstuAL7vSi
+[2026-04-11T19:50:11.276Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:11.277Z] [TRADE] BUY A9cnysJe... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:11.552Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:11.552Z] [INFO ]    Token:     6C7BivG4osXk1xgbFJZz5k3fkTFpHyMVB7VZM6WvUDnk
+[2026-04-11T19:50:11.552Z] [INFO ]    Liquidity: 0.02 SOL
+[2026-04-11T19:50:11.553Z] [INFO ]    TX:        https://solscan.io/tx/4wMHJyfYkHNsPsBySmidrkbZ72g6XZaj3cUSWQ7hY4TUnQZfnkTDCRwwaswSRPV1XRj1NcPzY4EfwvC5KCfK7GwY
+[2026-04-11T19:50:11.553Z] [INFO ]    ⛔ Skipped: 0.02 SOL < min 5 SOL
+[2026-04-11T19:50:12.458Z] [TRADE] BUY 74MK6Lg8... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:12.574Z] [TRADE] BUY H3zv6xrQ... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:12.809Z] [TRADE] BUY 4VJ1RccP... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:13.857Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:13.969Z] [WARN ] Buy attempt 1 failed: failed to get info about account 6ToTR4PBsRfyCMeKSKmsnnMtQy44JxPnhbdj8TqSBCTL: Error: 429 Too Many Requests: {"jsonrpc": — retrying in 1500ms
+[2026-04-11T19:50:14.321Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:14.322Z] [INFO ]    Token: GcwQykRgHmyy2pAb1qzCovDSKxiG6dvXbwF4JdE6pump
+[2026-04-11T19:50:14.322Z] [INFO ]    TX:    https://solscan.io/tx/5pEUGZozMFyhiiSpC2iTzEngj2epUf2m9Hrd3EUSb11HGZAdZk7qfVhoTA5x3euJPy2asZFvJ88EZEbSFWmypbK
+[2026-04-11T19:50:14.324Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:14.325Z] [TRADE] BUY GcwQykRg... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:15.220Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:15.220Z] [INFO ]    Token:     HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump
+[2026-04-11T19:50:15.221Z] [INFO ]    Liquidity: 4369.03 SOL
+[2026-04-11T19:50:15.221Z] [INFO ]    TX:        https://solscan.io/tx/3Ls2fAg9yVHAVo6gf4ciduo2JNhEYGQk2cM6ym6jt1AFA5gb816qFp3DRtuek25FtVJrnYsCjehcdE4sMZhVp3WU
+[2026-04-11T19:50:15.249Z] [ERROR] Buy failed after 3 attempts: failed to get info about account Dwq4PxyBQ8dHPmP5u5H7bHsjHp46StGtkSy2gEVedDm: Error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:15.250Z] [ERROR]    ❌ Buy failed: failed to get info about account Dwq4PxyBQ8dHPmP5u5H7bHsjHp46StGtkSy2gEVedDm: Error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:15.470Z] [TRADE] BUY Dfh5DzRg... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:15.581Z] [ERROR] Pump.fun sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:15.723Z] [TRADE] BUY OK 7ZcQM4RZ... | https://solscan.io/tx/htd6Gi1akXvTu7cqge6mLMRB1EmtT2ajrqu4nYARKiDmrxTBcNRm2inFW2Hz5N4eWEh1jWrwo1XQWZh7Arb2UJw
+[2026-04-11T19:50:15.804Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 3000ms
+[2026-04-11T19:50:15.806Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 191386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 9198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:15.808Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 191386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 9198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:15.821Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:15.855Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:16.312Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:16.315Z] [INFO ]    Token:     CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump
+[2026-04-11T19:50:16.316Z] [INFO ]    Liquidity: 3.08 SOL
+[2026-04-11T19:50:16.316Z] [INFO ]    TX:        https://solscan.io/tx/5eWSQdCfDiQuQuwVf4bTwsLacdURQkDULmd2RKwUuBR5Aey6s3utqeEnw7MzoT964HT7JaDvQkZPdNDWcAiKYH2p
+[2026-04-11T19:50:16.316Z] [INFO ]    ⛔ Skipped: 3.08 SOL < min 5 SOL
+[2026-04-11T19:50:16.451Z] [INFO ]    Pool: BmsZE6TkZYskyS1PatPKRyyazGdxWFxdia4BuvLg9AgY
+[2026-04-11T19:50:16.452Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:16.452Z] [TRADE] BUY HgBRWfYx... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:16.857Z] [TRADE] BUY DJmqPTJg... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:17.116Z] [WARN ] Buy attempt 1 failed: failed to get info about account AaSc4KZT7Zq9d9KdZAxuAYmgUojdowxXRc2aD3TgFkmG: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:17.722Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:17.723Z] [INFO ]    Token:     87diB5fjDD9fhGvExu9i6LiJrtg4yQxF82mWK7hHpump
+[2026-04-11T19:50:17.728Z] [INFO ]    Liquidity: 17.32 SOL
+[2026-04-11T19:50:17.729Z] [INFO ]    TX:        https://solscan.io/tx/4fpCcRJzHj5Qq5GFSdmkZQyr7kicL1M9qtiN3JyVk3QZ1bQtaR3DuAvnq4V33dCBXMeHgXZtmtVtUQixZpVKmLPe
+[2026-04-11T19:50:18.058Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:18.270Z] [INFO ]    Pool: 2sjjioHnaj57r7LbA7aCWJJXVqrBGcWMkZWUwq5iyPhT
+[2026-04-11T19:50:18.272Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:18.272Z] [TRADE] BUY 87diB5fj... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:18.556Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:18.557Z] [INFO ]    Token:     7hWcHohzwtLddDUG81H2PkWq6KEkMtSDNkYXsso18Fy3
+[2026-04-11T19:50:18.558Z] [INFO ]    Liquidity: 873.36 SOL
+[2026-04-11T19:50:18.558Z] [INFO ]    TX:        https://solscan.io/tx/22aNVzqHhTTqafK76cFUpSfnYFbpaVBX6tBcAdjf7UJbTX5rQwyQootP9ZVvNJr5mLaNeFqTXGdis8r5hmSB5UQc
+[2026-04-11T19:50:18.617Z] [TRADE] BUY J3NKxxXZ... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:18.804Z] [TRADE] BUY EKpQGSJt... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:18.822Z] [TRADE] BUY H3zv6xrQ... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:18.856Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 191386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 9198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:18.857Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 191386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 9198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:19.271Z] [INFO ]    Pool: GYKDfe5xuvAwvq5ECWC7cNCRkGU3Pjgb87pgWah5QmHZ
+[2026-04-11T19:50:19.272Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:19.274Z] [TRADE] BUY 7hWcHohz... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:19.589Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:19.590Z] [INFO ]    Token: EVLZbPAG2G82ActxfQbkLa3i9Sv1Vz9ZomyMNdspump
+[2026-04-11T19:50:19.591Z] [INFO ]    TX:    https://solscan.io/tx/2RNxWQYGiQKzNABF7BgDk4VuoTRfFKmmcpkF1x9GFWNxg97RdWTmnCot1VLtMkU5A4h7Wa3moxD3bSr7Ad93M7eM
+[2026-04-11T19:50:19.591Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:19.592Z] [TRADE] BUY EVLZbPAG... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:19.605Z] [TRADE] BUY GcwQykRg... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:21.271Z] [WARN ] Buy attempt 1 failed: failed to get info about account DJqdsM3XHeYUVMtV6EuUTPB7stydyC94aSxGyLp6tqBB: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:21.572Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:21.572Z] [INFO ]    Token:     2wJ3fmerwqica9Jrjk2H8YyrtBxcYjAwh2xMd1yzpump
+[2026-04-11T19:50:21.573Z] [INFO ]    Liquidity: 16.88 SOL
+[2026-04-11T19:50:21.574Z] [INFO ]    TX:        https://solscan.io/tx/4te3tj9Q62gC6MZ42p1m8z5jnxanaKbBL6vJNYbEd6a27nWjgNq5JQZGaKJyyBPepgiX6vz5LjPPwSSiwYLj99Qo
+[2026-04-11T19:50:22.179Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:22.236Z] [INFO ]    Pool: Ppi6579Abuo3VWaksgkuN3DzgYPDGG76R55K1o3Q8CT
+[2026-04-11T19:50:22.236Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:22.237Z] [TRADE] BUY 2wJ3fmer... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:22.782Z] [TRADE] BUY HS4RawQs... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:23.228Z] [TRADE] BUY OK 9mKmj7HA... | https://solscan.io/tx/3WR3e2TL6i2yBUAzZQWeu12xywrh7gztnRDJLfMF82YuXsuzHTfZM1G3qABYRdSqZKjbeKijFWsN3ndjFw3Mcomg
+[2026-04-11T19:50:23.330Z] [WARN ] Buy attempt 2 failed: failed to get recent blockhash: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:23.680Z] [TRADE] BUY EVLZbPAG... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:23.735Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:23.784Z] [ERROR] Buy failed after 3 attempts: failed to get info about account CuvNCc5bqXQhGiBW7vHjjRwgKiNk8zbyTQrdYqEpKLbQ: TypeError: fetch failed
+[2026-04-11T19:50:23.785Z] [ERROR]    ❌ Buy failed: failed to get info about account CuvNCc5bqXQhGiBW7vHjjRwgKiNk8zbyTQrdYqEpKLbQ: TypeError: fetch failed
+[2026-04-11T19:50:25.826Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:26.133Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:26.134Z] [INFO ]    Token:     5XqzzdodsNtAM8TtQyiqGVbD7GwLBBN7oVnRA3hLpump
+[2026-04-11T19:50:26.134Z] [INFO ]    Liquidity: 758.65 SOL
+[2026-04-11T19:50:26.135Z] [INFO ]    TX:        https://solscan.io/tx/37TzcV8L8P7HAjWGwbYmm8YP3dJuW6SBXZy6Y2FXLYycjAsEEtHqEmzVjD8GHM1GPAj4sR88wVNmQ1C2V3E2svqz
+[2026-04-11T19:50:26.373Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:26.373Z] [INFO ]    Token:     85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg
+[2026-04-11T19:50:26.374Z] [INFO ]    Liquidity: 242.86 SOL
+[2026-04-11T19:50:26.374Z] [INFO ]    TX:        https://solscan.io/tx/3Yn5zy3AHQMEJ4Gv4CEPxFXoZKhro6VyGmoLvjaC13eZYw5qxTQmy2npD3icHqcdcRi6bBz9JFA3HrqcJQj3deW8
+[2026-04-11T19:50:26.381Z] [TRADE] BUY 4Cii7Ycu... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:26.804Z] [TRADE] BUY GcwQykRg... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:26.875Z] [INFO ]    Pool: HGRvEZF83Hm2x5HoVx9ec2cBiAjTmWFHK6VCUPLH4yDY
+[2026-04-11T19:50:26.875Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:26.875Z] [TRADE] BUY 85cQsFgb... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:26.881Z] [INFO ]    Pool: FAipE7GQSYqNM4LSB8Fu4MaBctc6ZzeHTPPrL6iXRY5Z
+[2026-04-11T19:50:26.892Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:26.894Z] [TRADE] BUY 5Xqzzdod... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:26.928Z] [TRADE] BUY OK BJvb2NzH... | https://solscan.io/tx/41WFK3gSyGaBkfgVufazYagZsnjbavErsaKUK2ymTq2qutNVrWQbyk87XdtnTRihnYQ8RCYak2JWcGbBBRRpnR8R
+[2026-04-11T19:50:27.792Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:27.792Z] [INFO ]    Token: 9W2rebs5KWrSrHU59VE3PpoyDgHWQ67JCWPrrKtppump
+[2026-04-11T19:50:27.793Z] [INFO ]    TX:    https://solscan.io/tx/5c4iYXCog2MtqGXxRR9LYDtaCSqgo6j9tASw1pjS5hLqCzXwENL8qTgLCmFZUuQLU76hLmJQCJCYQgg73JkeeR2y
+[2026-04-11T19:50:27.793Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:27.794Z] [TRADE] BUY 9W2rebs5... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:28.042Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 189886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 10698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:28.042Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 189886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 10698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:28.197Z] [ERROR] Buy failed after 3 attempts: failed to get info about account BuPT8xoYQvLRGqxWHG5c2k4Hrz3rPYY2kWNSJmbG7Xve: Error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:28.198Z] [ERROR]    ❌ Buy failed: failed to get info about account BuPT8xoYQvLRGqxWHG5c2k4Hrz3rPYY2kWNSJmbG7Xve: Error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:50:28.837Z] [TRADE] BUY 74MK6Lg8... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:29.032Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:29.033Z] [INFO ]    Token:     7bQsj9DciGXs6cTkhB3D1WbcEjuMpmD7amQRWjEVBpu
+[2026-04-11T19:50:29.034Z] [INFO ]    Liquidity: 25.34 SOL
+[2026-04-11T19:50:29.044Z] [INFO ]    TX:        https://solscan.io/tx/Pq4UAe8eUNCVPiHwdy6wDPD7Fjs7JdAQ9ShxGTaBgs95FbHszzawM4RjTpt8nx3EoaDLtTSYh6a1jANLXQG9GVA
+[2026-04-11T19:50:29.704Z] [WARN ] Buy attempt 1 failed: failed to get info about account 2sjjioHnaj57r7LbA7aCWJJXVqrBGcWMkZWUwq5iyPhT: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:29.713Z] [WARN ] Buy attempt 1 failed: failed to get info about account BmsZE6TkZYskyS1PatPKRyyazGdxWFxdia4BuvLg9AgY: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:29.718Z] [INFO ]    📊 Position opened | tokens received: 583712452460
+[2026-04-11T19:50:29.739Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 3000ms
+[2026-04-11T19:50:29.773Z] [INFO ]    Pool: 8rY1rdAnrHqJDy6a7nTykS3NyNUU4jV8b5wfFFovAaMG
+[2026-04-11T19:50:29.774Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:29.775Z] [TRADE] BUY 7bQsj9Dc... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:31.205Z] [TRADE] BUY 87diB5fj... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:31.216Z] [TRADE] BUY HgBRWfYx... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:32.537Z] [INFO ]    📊 Position opened | tokens received: 0
+[2026-04-11T19:50:32.743Z] [TRADE] BUY Dfh5DzRg... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:33.053Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:33.054Z] [INFO ]    Token:     D9DLMDfcoFogu5rJckskycfVNkVoWnzNHHFUHGdEKANB
+[2026-04-11T19:50:33.055Z] [INFO ]    Liquidity: 0.01 SOL
+[2026-04-11T19:50:33.056Z] [INFO ]    TX:        https://solscan.io/tx/244cdJnH6Zfu7aBtB6J33zXeMysYxqE7kn6dtnWxppK2BkrsoQXR1q7sExsoHtELpPbPVMPG8yXKVwrsHzuovNYZ
+[2026-04-11T19:50:33.056Z] [INFO ]    ⛔ Skipped: 0.01 SOL < min 5 SOL
+[2026-04-11T19:50:34.717Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:34.719Z] [INFO ]    Token: 3qUHPB4fJ6LijE5Zjo8ay2rzPy6CPwAQTzxDmdtdbvqp
+[2026-04-11T19:50:34.720Z] [INFO ]    TX:    https://solscan.io/tx/4eG1mB5UZc3trDSBBboKJ2GohBPsawDrDH4G8txqE7wpatsQrCLbdWV1vj8kshYdYnrdYSYwRKa3nm2jc9kVLRM4
+[2026-04-11T19:50:34.721Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:34.721Z] [TRADE] BUY 3qUHPB4f... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:35.223Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 354322 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 27592 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 349851 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:35.224Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 354322 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 27592 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 349851 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:35.672Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 361822 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20092 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 357351 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:35.673Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 361822 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20092 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 357351 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:36.214Z] [TRADE] BUY OK 3qq54YqA... | https://solscan.io/tx/2yUcXRVmn65xABJLng4yG4zE3Z8a1cLf3vYbQXY4jxjK16TM8hX1oK3Raa6z1Uxu6Fk2XdZncXskF18L3GgZTvsM
+[2026-04-11T19:50:36.513Z] [TRADE] BUY OK 6vVfbQVR... | https://solscan.io/tx/3KHH6Cc9wdzX6FJscjTZQTAEoHJFTKrH6XZ6WoNEn3zQPdhCy8JfepzHkUtTPqCwxAH48j197v3CXubDeyj8NVWJ
+[2026-04-11T19:50:37.427Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:37.428Z] [INFO ]    Token:     8kp27iQox1vsuo7wCuPiYGh3ZFQDAy8hB4qwn5Abpump
+[2026-04-11T19:50:37.428Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:50:37.428Z] [INFO ]    TX:        https://solscan.io/tx/2FLMWbjrHbPkA5LokrFmkm8seZf2N3TxxKb1qnFuJ9C2LoDTjQu6QAUxgZFAfWDbdhMF6pvp6jjncXXvUaqu4rMi
+[2026-04-11T19:50:37.428Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:50:37.630Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:37.631Z] [INFO ]    Token:     HwPtbFpd3VTe3tfyosoVtPf9WPuSk5gAKkN5xp6Npump
+[2026-04-11T19:50:37.632Z] [INFO ]    Liquidity: 771.55 SOL
+[2026-04-11T19:50:37.632Z] [INFO ]    TX:        https://solscan.io/tx/4pNocnXjPNYtVPAB7ue8tRjB8omAXZMNhYeUWzXQEjeqCD9nVNzfXTABVBWnekJaQtS6sBs8jZy7Kv8WbhLRoFRG
+[2026-04-11T19:50:37.713Z] [ERROR] Buy failed after 3 attempts: failed to get info about account 7mcMyuhaLpfDCRWkow3b6j64AJA1nhNof7k6ibBxmQMX: TypeError: fetch failed
+[2026-04-11T19:50:37.724Z] [ERROR]    ❌ Buy failed: failed to get info about account 7mcMyuhaLpfDCRWkow3b6j64AJA1nhNof7k6ibBxmQMX: TypeError: fetch failed
+[2026-04-11T19:50:38.722Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:50:38.849Z] [INFO ]    Pool: 3k8EFqC3NU2cdqxLuoJxaJq3FYhNXXATf4hGK2A4BZ8N
+[2026-04-11T19:50:38.952Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:38.953Z] [TRADE] BUY HwPtbFpd... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:39.286Z] [WARN ] Buy attempt 1 failed: failed to get info about account FAipE7GQSYqNM4LSB8Fu4MaBctc6ZzeHTPPrL6iXRY5Z: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:39.675Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:39.882Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:39.893Z] [INFO ]    Token: EQ1jSH3RjkReD56JZhQmHA7EYjo6CW8pAPehhFyHpump
+[2026-04-11T19:50:39.894Z] [INFO ]    TX:    https://solscan.io/tx/5wCWPZdScK5fiRvnfkVrQYVYos7Nj1t9sqMMJV1WRxNWWT22nB7KkXQfQSme4ScqVsCopEdcc468WPxXvEfhYmqU
+[2026-04-11T19:50:39.896Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:39.896Z] [TRADE] BUY EQ1jSH3R... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:40.283Z] [ERROR] Buy failed after 3 attempts: failed to get info about account Hrppm2yYNoCrbDkqKx79FmLBgjdsb5xFyz2L9657tECC: TypeError: fetch failed
+[2026-04-11T19:50:40.283Z] [ERROR]    ❌ Buy failed: failed to get info about account Hrppm2yYNoCrbDkqKx79FmLBgjdsb5xFyz2L9657tECC: TypeError: fetch failed
+[2026-04-11T19:50:40.789Z] [TRADE] BUY 5Xqzzdod... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:41.177Z] [TRADE] BUY 3qUHPB4f... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:41.285Z] [WARN ] Buy attempt 1 failed: failed to get recent blockhash: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:41.779Z] [WARN ] Buy attempt 2 failed: failed to get info about account DJqdsM3XHeYUVMtV6EuUTPB7stydyC94aSxGyLp6tqBB: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:42.278Z] [WARN ] Buy attempt 1 failed: failed to get info about account 8rY1rdAnrHqJDy6a7nTykS3NyNUU4jV8b5wfFFovAaMG: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:42.280Z] [WARN ] Buy attempt 2 failed: failed to get recent blockhash: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:42.777Z] [WARN ] Buy attempt 2 failed: failed to get info about account 2sjjioHnaj57r7LbA7aCWJJXVqrBGcWMkZWUwq5iyPhT: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:42.778Z] [WARN ] Buy attempt 2 failed: failed to get info about account BmsZE6TkZYskyS1PatPKRyyazGdxWFxdia4BuvLg9AgY: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:42.787Z] [TRADE] BUY 9W2rebs5... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:42.797Z] [INFO ]    📊 Position opened | tokens received: 3000497535
+[2026-04-11T19:50:42.947Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:42.948Z] [INFO ]    Token:     CoLLXyg6TzLgAeAP13Ci5WhcXs5u3c2LsGzrR9anMuUP
+[2026-04-11T19:50:42.948Z] [INFO ]    Liquidity: 299.39 SOL
+[2026-04-11T19:50:42.948Z] [INFO ]    TX:        https://solscan.io/tx/3h6pnYmj4bDe1KEResSgM46kqG7wSRCmfFKbHCriusvC43jLKsKSBsKRz3H8icN638bqivFABLTvswnJV4ZxaHZp
+[2026-04-11T19:50:43.161Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:43.744Z] [INFO ]    📊 Position opened | tokens received: 491519871
+[2026-04-11T19:50:43.778Z] [TRADE] BUY 7bQsj9Dc... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:43.893Z] [INFO ]    Pool: 5kkGeDtRqXV69xwC3xwXvdbxgD9VPi1JYCom4gtaH4kn
+[2026-04-11T19:50:43.893Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:43.894Z] [TRADE] BUY CoLLXyg6... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:44.373Z] [TRADE] BUY OK EgURibe1... | https://solscan.io/tx/59yYdKyx5jrW4fdW6mHZ57cDbbZBAYT9L8MqjEaNipiKCYaN98mq2e6JuFu5txqSKcF5jDp3eqgcz9z6AQuyaRw5
+[2026-04-11T19:50:44.373Z] [TRADE] BUY OK 63LfDmNb... | https://solscan.io/tx/3DhyYevE7WassNYuenUW56K5Nz5xbKbAyiDtfN6qrvtNRsG6LpXPkzgzmSCnnb3hMfwXk5t4WJkkrfsBpm1p1zGs
+[2026-04-11T19:50:44.724Z] [TRADE] BUY EQ1jSH3R... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:44.732Z] [INFO ]    📊 Position opened | tokens received: 0
+[2026-04-11T19:50:44.779Z] [TRADE] BUY HS4RawQs... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:45.280Z] [TRADE] BUY EVLZbPAG... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:45.683Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 358822 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 23092 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 354351 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:45.683Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 358822 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 23092 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 354351 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:45.779Z] [TRADE] BUY 87diB5fj... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:45.781Z] [TRADE] BUY HgBRWfYx... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:45.962Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:45.964Z] [INFO ]    Token:     FXZCRZmYT3UsUNo9PKR2QgrnYUJAGUgPp8KEbpmz9s7f
+[2026-04-11T19:50:45.964Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:50:45.965Z] [INFO ]    TX:        https://solscan.io/tx/2fwKiM8GsPQ8xd9pUddeiUSBx4PPz9gSdv9fzEw1BjURaTEgZFfjEPtdkQw9bRmA4ySAESSAQQf6pPdji2bJQxad
+[2026-04-11T19:50:45.965Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:50:46.137Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:46.137Z] [INFO ]    Token: CnuP1WHJyUiYv85xsX9r9kQby5iCMta4LWwBk2ycpump
+[2026-04-11T19:50:46.137Z] [INFO ]    TX:    https://solscan.io/tx/28myBiJDEhCzJTR55Jyo7qWmVxbJMXKk6PqNBE4afUf6ohND3xeqiPUqfw3TFfpF3qoRWCTo5F8NpdXmtf2wGSrQ
+[2026-04-11T19:50:46.137Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:46.137Z] [TRADE] BUY CnuP1WHJ... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:47.062Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 192886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 7698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:47.062Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 192886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 7698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:47.943Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:48.131Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:50:48.131Z] [INFO ]    Token: aT1KKBPSmr1CzJBrdWzvnL1anXcKCgcBgEEkzN7pump
+[2026-04-11T19:50:48.131Z] [INFO ]    TX:    https://solscan.io/tx/3QgkWRkRnn1QLzV7vXvsvsyCyCyr4NAqzm8f3jW5Ec4XCnP44jJRrU9mXGbHrSEqE7rriGz6TZb7HAhtQJVNycSb
+[2026-04-11T19:50:48.131Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:48.131Z] [TRADE] BUY aT1KKBPS... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:49.443Z] [TRADE] BUY CnuP1WHJ... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:50.619Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:50.620Z] [INFO ]    Token:     3roGjzv4TeaWFN8VN6hfUKAsmoVUrYmmB2Dz3NYF1GAA
+[2026-04-11T19:50:50.620Z] [INFO ]    Liquidity: 39.33 SOL
+[2026-04-11T19:50:50.620Z] [INFO ]    TX:        https://solscan.io/tx/8FSFqnZxBferiJyZV8s3ZXynLdhE2CNy99u6LXNF86bAbaFoDKT3qhZU1DA7S8fBNQanLy2syeCVn5vtBVV5ie2
+[2026-04-11T19:50:50.735Z] [INFO ]    📊 Position opened | tokens received: 44413454
+[2026-04-11T19:50:50.909Z] [INFO ]    Pool: 9nFVdjQDYjVNEtvWRVBZXLXX6T8H5EFxHoM8pwwMuReC
+[2026-04-11T19:50:50.909Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:50.909Z] [TRADE] BUY 3roGjzv4... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:52.067Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:52.785Z] [WARN ] Buy attempt 2 failed: failed to get recent blockhash: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:52.872Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 1500ms
+[2026-04-11T19:50:54.205Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 360322 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21592 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 355851 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:54.206Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: InitializeAccount3",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 360322 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21592 of 377443 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 invoke [1]",
+  "Program log: Error: User token input does not match amm",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 consumed 10516 of 355851 compute units",
+  "Program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 failed: custom program error: 0x2a"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:54.404Z] [TRADE] BUY aT1KKBPS... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:54.922Z] [WARN ] Buy attempt 2 failed: failed to get info about account 8rY1rdAnrHqJDy6a7nTykS3NyNUU4jV8b5wfFFovAaMG: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:55.067Z] [TRADE] BUY CnuP1WHJ... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:55.158Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:55.159Z] [INFO ]    Token:     3yhsQKMeFDo3FN5vxRZnEvvr9cN67aU9qwrMrpURgHVU
+[2026-04-11T19:50:55.159Z] [INFO ]    Liquidity: 1090.05 SOL
+[2026-04-11T19:50:55.160Z] [INFO ]    TX:        https://solscan.io/tx/4ZMSg4GyY83GbFz1J8Xm8n34o4LUEc7fwSibKpcExVkfqp4mTx1WGeFrEB75ZMyUZgDkyVPtHgHLgip7inFqxQjh
+[2026-04-11T19:50:55.528Z] [WARN ] Buy attempt 1 failed: failed to get info about account 4H1fp7KnJWcgF6iVdd7B5HrwpCT6phz6QAo69gKet3Cu: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:50:55.540Z] [WARN ] Buy attempt 2 failed: failed to get info about account J7L6TJc51UHvmH5Ragcprx39v9RTM89cuWcr6mCijfPF: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:55.716Z] [INFO ]    📊 Position opened | tokens received: 11888451360
+[2026-04-11T19:50:55.789Z] [TRADE] BUY 3qUHPB4f... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:56.001Z] [ERROR] Buy failed after 3 attempts: failed to get info about account Gs8DN2PKEMW5vYiVWfZVj6ga45ceZxaeJjemaWpFsugt: TypeError: fetch failed
+[2026-04-11T19:50:56.001Z] [ERROR]    ❌ Buy failed: failed to get info about account Gs8DN2PKEMW5vYiVWfZVj6ga45ceZxaeJjemaWpFsugt: TypeError: fetch failed
+[2026-04-11T19:50:56.003Z] [WARN ] Buy attempt 2 failed: failed to get info about account 5ikywmyZob9GjRMg3TogxWAmnguTZnzZQhAMenvgLfGR: TypeError: fetch failed — retrying in 3000ms
+[2026-04-11T19:50:56.596Z] [TRADE] BUY OK 7hWcHohz... | https://solscan.io/tx/43449pbHyG15psQGHyZVSytp1Yuqit4HhX4ia9oQsfZN8FXeMpXCiwdnmNteL3oZ2HESmD8doSetteaBBc1g4x8N
+[2026-04-11T19:50:56.608Z] [TRADE] BUY OK 85cQsFgb... | https://solscan.io/tx/QX2rs9hp9AjrTHfDoLe4zAtaoV2vffa8iTcNH6iGYmELK5k6bDkQ8D7kFD28UBFjvYsntCHWxhw53XY6D6DFMMY
+[2026-04-11T19:50:56.608Z] [TRADE] BUY OK 2wJ3fmer... | https://solscan.io/tx/2XM4NcrjHm7vrxcrcsKgHShJAhZAW7cCUG373Lx7RYhFwtbocNewxqSMShbfS9SCqR6A84RaK1SYGNgMumj9v2uP
+[2026-04-11T19:50:56.609Z] [TRADE] BUY OK J3NKxxXZ... | https://solscan.io/tx/7RWqqp1Q6DU97JP95ynnFrbUUrtiMmcpJoVwXKoYYt5hEa8EAf2trpdDJUw2GmWcBpNt9L2MdrhxL9Cx4p1dsN5
+[2026-04-11T19:50:56.817Z] [INFO ]    Pool: 8zeP7sqNXpPcoUXMhDWb7eNSy7aZQCvEALr1JuijdckX
+[2026-04-11T19:50:56.827Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:56.828Z] [TRADE] BUY 3yhsQKMe... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:56.913Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:50:56.913Z] [INFO ]    Token:     5Wd2ALxQfnpgQKCyH4WL9giBiiuuLuJs84CJxfQccvmN
+[2026-04-11T19:50:56.914Z] [INFO ]    Liquidity: 39.35 SOL
+[2026-04-11T19:50:56.914Z] [INFO ]    TX:        https://solscan.io/tx/486QGjBeCbfppEwXyvV16knBvFXCK9bQCHHYABeqakPqnZ1xXWM8e753ato32vF2maQZ1q7JbFUywJ8ckFphoPyn
+[2026-04-11T19:50:57.067Z] [TRADE] BUY CoLLXyg6... | 0.01 SOL | attempt 2
+[2026-04-11T19:50:57.073Z] [WARN ] Buy attempt 2 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for ins — retrying in 3000ms
+[2026-04-11T19:50:57.358Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 192886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 7698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:57.359Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 192886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 7698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:57.739Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 194386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 6198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:57.739Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 194386 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 6198 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:50:57.923Z] [TRADE] BUY 7bQsj9Dc... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:58.541Z] [TRADE] BUY 9W2rebs5... | 0.01 SOL | attempt 3
+[2026-04-11T19:50:58.700Z] [INFO ]    Pool: 81E14MT778WvYKYpavCWoaqzSiT87VhboZqXmYgbABan
+[2026-04-11T19:50:58.701Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:50:58.701Z] [TRADE] BUY 5Wd2ALxQ... | 0.01 SOL | attempt 1
+[2026-04-11T19:50:59.004Z] [TRADE] BUY EQ1jSH3R... | 0.01 SOL | attempt 3
+[2026-04-11T19:51:00.074Z] [TRADE] BUY aT1KKBPS... | 0.01 SOL | attempt 3
+[2026-04-11T19:51:01.603Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:51:01.603Z] [INFO ]    Token: 6u3SG5phXW1yT4cUvpjTdsPyCi3zrPBsweN1wJnRpump
+[2026-04-11T19:51:01.603Z] [INFO ]    TX:    https://solscan.io/tx/4YUPw7cfZcyc9nW5eFhN8MFMvTAjgzKtjX3cbQtMt5FvpmrNcf7E7D4GtqYngLMqij2Wkd5L7nbAjPf6Xm6t16mH
+[2026-04-11T19:51:01.603Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:01.604Z] [TRADE] BUY 6u3SG5ph... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:02.121Z] [WARN ] Buy attempt 1 failed: failed to get info about account 9nFVdjQDYjVNEtvWRVBZXLXX6T8H5EFxHoM8pwwMuReC: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:51:02.161Z] [TRADE] BUY OK A9cnysJe... | https://solscan.io/tx/5EuZzMEnRP6Jsunsvd3n5RNptwQn2HRdnaBSp1j9ymHBJ8pnEsep4p6VMYQxqE4v17VauDQRCXmZK7y5jxsJtfxt
+[2026-04-11T19:51:02.172Z] [TRADE] BUY OK HwPtbFpd... | https://solscan.io/tx/5eUGAMcuGPaZWbC1VkjC3HzYQXAKtE1T12aHi8S6yHRh7RHQjSkJWrSJLNFRZdDukwrkVN3Tc1XBbnrnaaATJPhs
+[2026-04-11T19:51:02.942Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 192886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 7698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:51:02.942Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 192886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 7698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:51:03.511Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:03.513Z] [INFO ]    Token:     25p2BoNp6qrJH5As6ek6H7Ei495oSkyZd3tGb97sqFmH
+[2026-04-11T19:51:03.523Z] [INFO ]    Liquidity: 0.00 SOL
+[2026-04-11T19:51:03.524Z] [INFO ]    TX:        https://solscan.io/tx/2m1HC2U251vYWbWBAE4Br33K6Gu4uDb9ezNjiQJdnwUjrq3aZriZJAxNao5Cq7Poyfcrq14ZoCznebQY32XYrSq8
+[2026-04-11T19:51:03.524Z] [INFO ]    ⛔ Skipped: 0.00 SOL < min 5 SOL
+[2026-04-11T19:51:03.639Z] [TRADE] BUY 3roGjzv4... | 0.01 SOL | attempt 2
+[2026-04-11T19:51:04.540Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:04.541Z] [INFO ]    Token:     27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4
+[2026-04-11T19:51:04.542Z] [INFO ]    Liquidity: 132.96 SOL
+[2026-04-11T19:51:04.542Z] [INFO ]    TX:        https://solscan.io/tx/5Z6KtmHtndTYVkPnSTsD2zR1e6CwGXRW9Fv2aMTCKzuTTpwCygUCWaCNezC6nBUibBVogoTkHMVHxgMe52iJw4Kp
+[2026-04-11T19:51:04.789Z] [ERROR] Buy failed after 3 attempts: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 189886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 10698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:51:04.789Z] [ERROR]    ❌ Buy failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 2: incorrect program id for instruction. 
+Logs: 
+[
+  "Program ComputeBudget111111111111111111111111111111 success",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+  "Program log: Create",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program log: Instruction: GetAccountDataSize",
+  "Program log: Error: IncorrectProgramId",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 884 of 189886 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: incorrect program id for instruction",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 10698 of 199700 compute units",
+  "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL failed: incorrect program id for instruction"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+[2026-04-11T19:51:05.163Z] [INFO ]    Pool: DpQu1Eat9YCC8Yq3iV5x8qxzqTRPVQuV1yCj1Bv4AgQV
+[2026-04-11T19:51:05.163Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:05.163Z] [TRADE] BUY 27G8MtK7... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:06.017Z] [ERROR] Raydium sniper error: 429 Too Many Requests: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limited"}}
+[2026-04-11T19:51:08.173Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:51:08.185Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:51:08.186Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:51:08.188Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:51:08.416Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:08.416Z] [INFO ]    Token:     Ja9HoXwofEkh6yrR6hsSchG1KmnG7unHTCtRA6Kpump
+[2026-04-11T19:51:08.417Z] [INFO ]    Liquidity: 17.06 SOL
+[2026-04-11T19:51:08.417Z] [INFO ]    TX:        https://solscan.io/tx/2xpYMMLbBkhKnYRhjRPuaDWv8CAebLiCBUyAZMUUV8UDdZ55NvmWmZ17BXyWRjEvM6CGXNVYt7gmyfSwrEHwyFd8
+[2026-04-11T19:51:10.050Z] [INFO ]    Pool: EobBBz6dUChVvnYV8YSYYEqkpkhitAeVMWtU8TfsWbge
+[2026-04-11T19:51:10.051Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:10.051Z] [TRADE] BUY Ja9HoXwo... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:11.669Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:11.670Z] [INFO ]    Token:     G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump
+[2026-04-11T19:51:11.670Z] [INFO ]    Liquidity: 8545.18 SOL
+[2026-04-11T19:51:11.670Z] [INFO ]    TX:        https://solscan.io/tx/3RyqptMdzw9NPS2NpmQ1vhzbKNMC4FTExY45DhPcUWU2YKta7cE2JqkDpnqYS3cqrKQGUtau6S3zrps85of6yY6w
+[2026-04-11T19:51:11.991Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:11.992Z] [INFO ]    Token:     x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp
+[2026-04-11T19:51:11.992Z] [INFO ]    Liquidity: 301.02 SOL
+[2026-04-11T19:51:11.992Z] [INFO ]    TX:        https://solscan.io/tx/56uGuSbmSqgexfqvU54V5RF3F2pWBTen7nKYQzSpNLvbho81nZJkynGtTdw6r7NkNzPXNNaq8bK21Pft4qgAxM1r
+[2026-04-11T19:51:12.153Z] [WARN ] Buy attempt 1 failed: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 6: custom program error: 0x2a.  — retrying in 1500ms
+[2026-04-11T19:51:12.423Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:51:12.424Z] [INFO ]    Token: 7mHbJC5CUQswo96osZeHaebrhR3KYcGrjNWKne7ueiPs
+[2026-04-11T19:51:12.424Z] [INFO ]    TX:    https://solscan.io/tx/3gBMULWtudLkg4eahUrMnsaRKE8atvzJifj7RaxPoCjgyuKrEjLYF1FGmg5158V5Qk7WWdzxWj2h1FA5VHDXHvHJ
+[2026-04-11T19:51:12.425Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:12.425Z] [TRADE] BUY 7mHbJC5C... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:12.518Z] [INFO ]    Pool: D7rYGDh5RyP4UXPtW2dSUvg8BYkdPSB1ZdAdBKW1zqnX
+[2026-04-11T19:51:12.518Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:12.519Z] [TRADE] BUY G8aVC4nk... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:12.696Z] [WARN ] Buy attempt 1 failed: failed to get info about account DPYSkhhDemfy5JcGxpV2DhQLPcR7r3mr4zKHVCYRkwC1: TypeError: fetch failed — retrying in 1500ms
+[2026-04-11T19:51:12.698Z] [ERROR] Buy failed after 3 attempts: failed to get recent blockhash: TypeError: fetch failed
+[2026-04-11T19:51:12.699Z] [ERROR]    ❌ Buy failed: failed to get recent blockhash: TypeError: fetch failed
+[2026-04-11T19:51:12.760Z] [INFO ]    Pool: 6qJqDaYUMHkda55jP8h48FV2r7ejMFfudCFmY6z9a6uh
+[2026-04-11T19:51:12.761Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:12.761Z] [TRADE] BUY x95HN3DW... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:12.914Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:12.914Z] [INFO ]    Token:     CniPCE4b3s8gSUPhUiyMjXnytrEqUrMfSsnbBjLCpump
+[2026-04-11T19:51:12.914Z] [INFO ]    Liquidity: 2186.80 SOL
+[2026-04-11T19:51:12.915Z] [INFO ]    TX:        https://solscan.io/tx/nAh3RNd4jR7S2uECxb9QbDcZoXHQuZw9PVChpKu3SJZeUENKZsD4AuMa7SAAVzy6CmgeHcdVA9QKiup9oBqQqqH
+[2026-04-11T19:51:13.656Z] [INFO ] 
+🚀 New Raydium pool!
+[2026-04-11T19:51:13.656Z] [INFO ]    Token:     66bHtzcXqmLgkn668EG4ETzHL3RLz5ybdckqvrPppump
+[2026-04-11T19:51:13.656Z] [INFO ]    Liquidity: 39.55 SOL
+[2026-04-11T19:51:13.656Z] [INFO ]    TX:        https://solscan.io/tx/5ruPQXJkAaFnWQYhaRA31d6vCRW4QZy8BC5P7ozQFSkoAxRBHkgo7U6amZJLMhfcnm7PVs7i1y8VRVaagW3ntwH6
+[2026-04-11T19:51:13.671Z] [TRADE] BUY 27G8MtK7... | 0.01 SOL | attempt 2
+[2026-04-11T19:51:13.720Z] [ERROR] Unhandled: TypeError: fetch failed
+[2026-04-11T19:51:13.832Z] [INFO ] 
+🚀 New Pump.fun token!
+[2026-04-11T19:51:13.833Z] [INFO ]    Token: 2yH8ZRUfEddDayd8SRtC3pwN3EpbBWfnVcHksBhnpump
+[2026-04-11T19:51:13.833Z] [INFO ]    TX:    https://solscan.io/tx/2yJYMQXe7m6MsK55njBxfVj24QLPrWx5JxCFGVTAP6r1pN96Ahc8PZUMe4a6Xuub1rUtpxAKZs6mTseReaiuSJvS
+[2026-04-11T19:51:13.833Z] [INFO ]    💰 Entering 0.0100 SOL...
+[2026-04-11T19:51:13.833Z] [TRADE] BUY 2yH8ZRUf... | 0.01 SOL | attempt 1
+[2026-04-11T19:51:13.878Z] [INFO ] 🛑 Bot stopped.

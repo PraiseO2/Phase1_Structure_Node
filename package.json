@@ -1,0 +1,18 @@
+{
+  "name": "solana-botz",
+  "version": "1.0.0",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node --dns-result-order=ipv4first node_modules/.bin/ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.6",
+    "@solana/web3.js": "^1.95.0",
+    "dotenv": "^17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
