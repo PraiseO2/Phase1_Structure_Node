@@ -1,4 +1,4 @@
-# solana-botz 
+# solana-botz🤖👾 
 
 A high-performance automated trading bot for Solana meme coins. Snipers new token launches on Raydium AMM v4 and Pump.fun in real time, executes buys and sells directly on-chain with zero dependency on external APIs.
 
